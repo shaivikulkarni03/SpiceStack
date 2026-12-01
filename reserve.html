@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table | SpiceStack</title>
+  <link rel="stylesheet" href="reserve.css">
+  <script src="reserve.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">Spice<span>Stack</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="reserve.html" class="active">Reserve</a>
+    <a href="my-reservations.html">My Reservations</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">YOUR TABLE IS WAITING</p>
+    <h1>Reserve Your <span>Experience</span></h1>
+    <p>Choose your date, time and table. We'll take care of the rest.</p>
+  </section>
+
+  <section class="reservation-layout">
+
+    <div class="form-card">
+      <div class="section-heading">
+        <p class="eyebrow">BOOK A TABLE</p>
+        <h2>Reservation Details</h2>
+        <p>Fill in your details to request a reservation.</p>
+      </div>
+
+      <form id="reservationForm">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guestName">Full Name *</label>
+            <input type="text" id="guestName" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="guestPhone">Phone Number *</label>
+            <input type="tel" id="guestPhone" placeholder="10-digit mobile number" maxlength="10" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reservationDate">Reservation Date *</label>
+            <input type="date" id="reservationDate" required>
+          </div>
+
+          <div class="form-group">
+            <label for="reservationTime">Reservation Time *</label>
+            <select id="reservationTime" required>
+              <option value="">Select time</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="18:00">6:00 PM</option>
+              <option value="19:00">7:00 PM</option>
+              <option value="20:00">8:00 PM</option>
+              <option value="21:00">9:00 PM</option>
+              <option value="22:00">10:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guestCount">Number of Guests *</label>
+            <select id="guestCount" required>
+              <option value="">Select guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="7">7 Guests</option>
+              <option value="8">8 Guests</option>
+              <option value="9">9 Guests</option>
+              <option value="10">10 Guests</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="tableNumber">Choose Your Table *</label>
+            <select id="tableNumber" required>
+              <option value="">Select a table</option>
+              <option value="Table 1">Table 1 - 2 Guests</option>
+              <option value="Table 2">Table 2 - 4 Guests</option>
+              <option value="Table 3">Table 3 - 4 Guests</option>
+              <option value="Table 4">Table 4 - 6 Guests</option>
+              <option value="Table 5">Table 5 - 6 Guests</option>
+              <option value="Table 6">Table 6 - 8 Guests</option>
+              <option value="Table 7">Table 7 - 8 Guests</option>
+              <option value="Table 8">Table 8 - 10 Guests</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="specialNotes">Special Requests</label>
+          <textarea id="specialNotes" rows="4" placeholder="Birthday celebration, seating preference, allergies, etc."></textarea>
+        </div>
+
+        <div class="preorder-box">
+          <div>
+            <h3>Pre-order your meal</h3>
+            <p>Already selected dishes from our menu?</p>
+          </div>
+          <a href="menu.html" class="menu-link">View Menu →</a>
+        </div>
+
+        <div id="cartSummary" class="cart-summary"></div>
+
+        <button type="submit" class="submit-btn">Confirm Reservation →</button>
+
+        <p class="form-note">Your reservation request will be saved in this browser.</p>
+        <div id="formMessage" role="status" aria-live="polite"></div>
+
+      </form>
+    </div>
+
+    <aside class="info-card">
+      <div class="info-image"></div>
+      <div class="info-content">
+        <p class="eyebrow">THE SPICESTACK EXPERIENCE</p>
+        <h2>Good food. Great company.</h2>
+        <p>Make every meal memorable with a comfortable table and delicious food.</p>
+
+        <div class="info-detail">
+          <span>◷</span>
+          <div>
+            <strong>Opening Hours</strong>
+            <p>11:00 AM – 10:00 PM</p>
+          </div>
+        </div>
+
+        <div class="info-detail">
+          <span>✦</span>
+          <div>
+            <strong>Easy Reservations</strong>
+            <p>Choose your preferred date and table.</p>
+          </div>
+        </div>
+
+        <div class="info-detail">
+          <span>✓</span>
+          <div>
+            <strong>Meal Pre-order</strong>
+            <p>Add dishes from our menu before booking.</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 SpiceStack. Crafted for memorable dining.</p>
+</footer>
+
+</body>
+</html>

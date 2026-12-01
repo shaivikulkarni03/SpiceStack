@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Reservations | SpiceStack</title>
+
+    <link rel="stylesheet" href="myreservations.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="../index.html" class="logo">
+                Spice<span>Stack</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../menu.html">Menu</a>
+                <a href="../reserve.html">Reserve</a>
+                <a href="myreservations.html" class="active">My Reservations</a>
+                <a href="../hostess.html">Hostess</a>
+                <a href="../kitchen.html">Kitchen</a>
+                <a href="../analytics.html">Analytics</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-container">
+
+        <section class="page-heading">
+            <div>
+                <span class="eyebrow">YOUR DINING EXPERIENCE</span>
+                <h1>My Reservations</h1>
+                <p>Manage your bookings and keep track of your dining plans.</p>
+            </div>
+
+            <a href="../reserve.html" class="new-booking-btn">
+                + New Reservation
+            </a>
+        </section>
+
+
+        <!-- SUMMARY CARDS -->
+        <section class="summary-grid">
+
+            <div class="summary-card">
+                <div class="summary-icon">▤</div>
+                <p>Total Reservations</p>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">◷</div>
+                <p>Upcoming Reservations</p>
+                <h2 id="upcomingCount">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">✓</div>
+                <p>Confirmed Reservations</p>
+                <h2 id="confirmedCount">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-icon">○</div>
+                <p>Pending Reservations</p>
+                <h2 id="pendingCount">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- RESERVATION LIST -->
+        <section class="reservations-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">BOOKING MANAGEMENT</span>
+                    <h2>Your Bookings</h2>
+                </div>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="filter-bar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search by name or booking ID..."
+                    >
+                </div>
+
+                <select id="statusFilter">
+                    <option value="all">All Reservations</option>
+                    <option value="pending">Pending</option>
+                    <option value="confirmed">Confirmed</option>
+                    <option value="cancelled">Cancelled</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                </select>
+
+            </div>
+
+
+            <!-- RESERVATIONS -->
+            <div id="reservationsList" class="reservations-list">
+
+                <div class="loading-message">
+                    Loading your reservations...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+        <section class="information-box">
+            <div class="info-icon">i</div>
+            <div>
+                <h3>Need to make changes?</h3>
+                <p>
+                    You can cancel a reservation from your booking card.
+                    For a new dining experience, use the New Reservation button.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>Spice<span>Stack</span></h2>
+        <p>Fresh food. Smart dining. Better experiences.</p>
+        <p class="copyright">© 2026 SpiceStack. All rights reserved.</p>
+    </footer>
+
+
+    <script src="myreservations.js"></script>
+
+</body>
+</html>

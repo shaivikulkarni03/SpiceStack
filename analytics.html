@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics Dashboard | SpiceStack</title>
+<link rel="stylesheet" href="css/analytics.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Spice<span>Stack</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="reserve.html">Reserve</a>
+                <a href="my-reservations.html">My Reservations</a>
+                <a href="hostess.html">Hostess</a>
+                <a href="kitchen.html">Kitchen</a>
+                <a href="analytics.html" class="active">Analytics</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="analytics-container">
+
+        <!-- Header -->
+        <section class="analytics-header">
+            <div>
+                <h1>Analytics Dashboard</h1>
+                <p>Track restaurant performance and reservation activity.</p>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="analytics-stats">
+
+            <div class="analytics-card">
+                <span>Total Reservations</span>
+                <strong id="analyticsTotal">0</strong>
+            </div>
+
+            <div class="analytics-card">
+                <span>Pending Reservations</span>
+                <strong id="analyticsPending">0</strong>
+            </div>
+
+            <div class="analytics-card">
+                <span>Confirmed Reservations</span>
+                <strong id="analyticsConfirmed">0</strong>
+            </div>
+
+            <div class="analytics-card">
+                <span>Cancelled Reservations</span>
+                <strong id="analyticsCancelled">0</strong>
+            </div>
+
+            <div class="analytics-card">
+                <span>Ready Orders</span>
+                <strong id="analyticsReady">0</strong>
+            </div>
+
+            <div class="analytics-card">
+                <span>Estimated Booking Value</span>
+                <strong id="analyticsRevenue">₹0</strong>
+            </div>
+
+        </section>
+
+        <!-- Reservation Status -->
+        <section class="analytics-section">
+
+            <h2>Reservation Overview</h2>
+
+            <div id="analyticsStatusBars" class="analytics-bars">
+                <div class="analytics-empty">
+                    Loading reservation statistics...
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Popular Dishes -->
+        <section class="analytics-section">
+
+            <h2>Popular Dishes</h2>
+
+            <div id="popularDishes" class="analytics-bars">
+                <div class="analytics-empty">
+                    Loading popular dishes...
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Recent Reservations -->
+        <section class="analytics-section">
+
+            <h2>Recent Reservations</h2>
+
+            <div id="recentReservations">
+                <div class="analytics-empty">
+                    Loading recent reservations...
+                </div>
+            </div>
+
+        </section>
+
+        <p class="analytics-note">
+            Note: Analytics are generated from browser localStorage data.
+            Estimated booking value is based on non-cancelled reservations;
+            it does not represent verified payments or actual collected revenue.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 SpiceStack. All rights reserved.</p>
+            <p>Fresh food. Smart dining. Better experiences.</p>
+        </div>
+    </footer>
+<script src="css/js/analytics.js"></script>
+</body>
+</html>

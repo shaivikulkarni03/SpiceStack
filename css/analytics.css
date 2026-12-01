@@ -1,0 +1,269 @@
+
+/* ==============================
+   SPICESTACK ANALYTICS
+   Premium Restaurant Dashboard
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f5f0;
+    color: #292824;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    width: 100%;
+    background: #252923;
+    padding: 18px 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #fff !important;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #d58a52;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #e9e6df !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e5a16c !important;
+    border-bottom: 2px solid #e5a16c;
+}
+
+/* MAIN DASHBOARD */
+
+.analytics-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 45px auto;
+}
+
+.analytics-header {
+    margin-bottom: 32px;
+}
+
+.analytics-header h1 {
+    font-size: 34px;
+    color: #292824;
+    margin-bottom: 6px;
+}
+
+.analytics-header p {
+    color: #77736c;
+    font-size: 15px;
+}
+
+/* STATISTICS CARDS */
+
+.analytics-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.analytics-card {
+    background: #fff;
+    padding: 26px;
+    border-radius: 12px;
+    border: 1px solid #eae5dc;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.analytics-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.analytics-card span {
+    display: block;
+    color: #77736c;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.analytics-card strong {
+    display: block;
+    font-size: 32px;
+    color: #a95632;
+    font-weight: 800;
+}
+
+/* ANALYTICS SECTIONS */
+
+.analytics-section {
+    background: #fff;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #eae5dc;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.035);
+}
+
+.analytics-section h2 {
+    font-size: 21px;
+    color: #292824;
+    margin-bottom: 24px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #eee9e0;
+}
+
+/* BARS */
+
+.analytics-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.analytics-empty {
+    color: #88847c;
+    text-align: center;
+    padding: 25px;
+    background: #faf8f4;
+    border-radius: 8px;
+}
+
+/* RECENT RESERVATIONS */
+
+#recentReservations {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#recentReservations table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+#recentReservations th {
+    background: #f5f1e9;
+    color: #514c43;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+}
+
+#recentReservations td {
+    padding: 14px;
+    border-bottom: 1px solid #eee9e0;
+    font-size: 14px;
+}
+
+#recentReservations tr:hover td {
+    background: #faf8f4;
+}
+
+/* NOTE */
+
+.analytics-note {
+    color: #817b72;
+    font-size: 13px;
+    margin: 25px 0;
+    padding: 16px;
+    background: #eeeae1;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #252923;
+    color: #e9e6df;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .analytics-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-container {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .analytics-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-header h1 {
+        font-size: 27px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .analytics-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .analytics-section {
+        padding: 18px;
+    }
+}

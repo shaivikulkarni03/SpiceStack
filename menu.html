@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the SpiceStack restaurant menu and preorder your favourite dishes.">
+
+    <title>Our Menu | SpiceStack</title>
+
+  <!-- Shared CSS -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Menu CSS -->
+<link rel="stylesheet" href="css/css/menu.css">
+
+<!-- Menu JavaScript -->
+<script src="css/css/menu.js" defer></script>
+
+
+
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">S</span>
+            SpiceStack<span class="logo-dot">.</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="reserve.html">Reserve</a>
+            <a href="my-reservations.html">My Reservations</a>
+            <a href="hostess.html">Hostess</a>
+            <a href="kitchen.html">Kitchen</a>
+            <a href="analytics.html">Analytics</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="menu-hero">
+        <div class="menu-hero-content">
+            <span class="eyebrow">FRESHLY PREPARED · FULL OF FLAVOUR</span>
+            <h1>Discover Our <span>Menu</span></h1>
+            <p>Explore delicious favourites, choose your dishes and
+               preorder your meal with SpiceStack.</p>
+            <a href="#menuSection" class="primary-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menuSection">
+        <div class="section-heading">
+            <span class="eyebrow">MADE WITH CARE</span>
+            <h2>Our Signature Dishes</h2>
+            <p>Good food, fresh ingredients and unforgettable flavours.</p>
+        </div>
+
+        <div class="menu-toolbar">
+            <input type="search" id="menuSearch"
+                   placeholder="Search dishes..." aria-label="Search dishes">
+
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="veg">Vegetarian</button>
+                <button class="filter-btn" data-filter="nonveg">Non-Veg</button>
+                <button class="filter-btn" data-filter="spicy">Spicy</button>
+            </div>
+        </div>
+
+        <div class="menu-layout">
+            <div class="menu-grid" id="menuGrid"></div>
+
+            <aside class="cart-panel">
+                <div class="cart-heading">
+                    <h3><i class="fas fa-shopping-bag"></i> Your Order</h3>
+                    <span id="cartCount">0 items</span>
+                </div>
+
+                <div id="cartItems" class="cart-items">
+                    <p class="empty-cart">Your cart is empty. Add a dish to begin!</p>
+                </div>
+
+                <div class="cart-summary">
+                    <div><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+                    <div><span>GST (5%)</span><strong id="gst">₹0</strong></div>
+                    <div><span>Service charge (10%)</span><strong id="serviceCharge">₹0</strong></div>
+                    <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+                </div>
+
+                <button class="checkout-btn" id="preorderBtn">
+                    Continue to Reservation
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+                <p class="cart-note">Your order is saved in this browser for the reservation process.</p>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 SpiceStack. Crafted for food lovers.</p>
+</footer>
+
+<!-- Menu JavaScript -->
+<script src="js/menu.js" defer></script>
+
+</body>
+</html>

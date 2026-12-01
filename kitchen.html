@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kitchen Dashboard | SpiceStack</title>
+<link rel="stylesheet" href="kitchen.css">
+<script src="kitchen.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Spice<span>Stack</span></a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="reserve.html">Reserve</a>
+                <a href="my-reservations.html">My Reservations</a>
+                <a href="hostess.html">Hostess</a>
+                <a href="kitchen.html" class="active">Kitchen</a>
+                <a href="analytics.html">Analytics</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kitchen-container">
+
+        <!-- Page Header -->
+        <section class="kitchen-header">
+            <div>
+                <h1>Kitchen Dashboard</h1>
+                <p>Manage incoming orders and monitor kitchen preparation.</p>
+            </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="kitchen-stats">
+
+            <div class="kitchen-stat">
+                <span>Total Active Orders</span>
+                <strong id="kitchenTotal">0</strong>
+            </div>
+
+            <div class="kitchen-stat">
+                <span>Pending Orders</span>
+                <strong id="kitchenPending">0</strong>
+            </div>
+
+            <div class="kitchen-stat">
+                <span>Preparing</span>
+                <strong id="kitchenPreparing">0</strong>
+            </div>
+
+            <div class="kitchen-stat">
+                <span>Ready Orders</span>
+                <strong id="kitchenReady">0</strong>
+            </div>
+
+            <div class="kitchen-stat">
+                <span>Guests Arrived</span>
+                <strong id="kitchenArrived">0</strong>
+            </div>
+
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="kitchen-toolbar">
+
+            <input
+                type="search"
+                id="kitchenSearch"
+                placeholder="Search by guest, table or booking ID..."
+                aria-label="Search kitchen orders"
+            >
+
+            <select id="kitchenStatusFilter" aria-label="Filter orders by status">
+                <option value="all">All Orders</option>
+                <option value="pending">Pending</option>
+                <option value="preparing">Preparing</option>
+                <option value="ready">Ready</option>
+                <option value="cancelled">Cancelled</option>
+            </select>
+
+        </section>
+
+        <!-- Kitchen Orders -->
+        <section>
+            <div id="kitchenOrders" class="kitchen-orders">
+                <div class="kitchen-empty">
+                    <h3>Loading orders...</h3>
+                    <p>Your kitchen orders will appear here.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 SpiceStack. All rights reserved.</p>
+            <p>Fresh food. Smart dining. Better experiences.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
